@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Manager - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <h2 class="brand-title" style="text-align: center; color: white;">টি-ম্যানেজার</h2>
+        <p style="text-align: center; color: #d1d5db; margin-bottom: 20px;">অ্যাডমিন প্যানেলে স্বাগতম</p>
+        
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="email">ইমেইল</label>
+                <input type="email" id="email" placeholder="admin@example.com" required>
+            </div>
+            <div class="input-group">
+                <label for="password">পাসওয়ার্ড</label>
+                <input type="password" id="password" placeholder="123456" required>
+            </div>
+            <p id="errorMessage" style="color: #ef4444; font-size: 14px; text-align: center; display: none; margin-bottom: 10px;"></p>
+            
+            <button type="submit" class="login-btn">লগইন করুন</button>
+        </form>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.11.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.11.0/firebase-database-compat.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
